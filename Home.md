@@ -1,4 +1,3 @@
 Welcome to the nv wiki!
 
-![test](./nv_readme.png)
-
+![test](https://raw.github.com/wiki/ornl-situ/nv/nv_readme.png)
